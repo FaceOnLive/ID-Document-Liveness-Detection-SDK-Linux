@@ -61,7 +61,7 @@ It tells a real, physically present ID document apart from a spoof such as a scr
 Face liveness checks that the selfie shows a live person. Document liveness checks that the ID itself is a real document. A solid eKYC flow uses both.
 
 **Does it work offline?**
-Yes. It runs on your own Linux server and supports offline licence activation.
+Yes. It runs on your own Linux server and supports offline license activation.
 
 **Can I run it on mobile or Windows?**
 Yes. See the [ID Card, Passport & Driver License Recognition SDKs](https://github.com/FaceOnLive?q=ID-Card-Passport-Recognition-SDK) for Android, iOS, Flutter, Linux and Windows, which include document liveness.
@@ -79,7 +79,7 @@ See the [hosted API option](https://solutions.faceonlive.si/hosted-api?utm_sourc
 
 ## Setup
 
-1. Get a licence key: request a trial at **[solutions.faceonlive.si](https://solutions.faceonlive.si/?utm_source=github&utm_medium=readme&utm_campaign=ID-Document-Liveness-Detection-SDK-Linux)** or **[faceonlive.com](https://faceonlive.com/contacts/?utm_source=github&utm_medium=readme&utm_campaign=ID-Document-Liveness-Detection-SDK-Linux)**.
+1. Get a license key: request a trial at **[solutions.faceonlive.si](https://solutions.faceonlive.si/?utm_source=github&utm_medium=readme&utm_campaign=ID-Document-Liveness-Detection-SDK-Linux)** or **[faceonlive.com](https://faceonlive.com/contacts/?utm_source=github&utm_medium=readme&utm_campaign=ID-Document-Liveness-Detection-SDK-Linux)**.
 2. Provide the key via the `LICENSE_KEY` environment variable (online) or `license.txt` (offline).
 3. Install requirements, then run a demo:
    ```bash
@@ -110,15 +110,15 @@ init_sdk()                                                   # initSDK
 
 | Need | Repository |
 |---|---|
-| Read ID cards, passports and driver licences (OCR, MRZ) | [ID-Card-Passport-Recognition-SDK-Linux](https://github.com/FaceOnLive/ID-Card-Passport-Recognition-SDK-Linux) |
+| Read ID cards, passports and driver licenses (OCR, MRZ) | [ID-Card-Passport-Recognition-SDK-Linux](https://github.com/FaceOnLive/ID-Card-Passport-Recognition-SDK-Linux) |
 | Face liveness / anti-spoofing | [Face-Liveness-Detection-SDK-Linux](https://github.com/FaceOnLive/Face-Liveness-Detection-SDK-Linux) |
 | Deepfake detection | [DeepFake-Detection-SDK-Linux](https://github.com/FaceOnLive/DeepFake-Detection-SDK-Linux) |
 | Face recognition and 1:N search | [Face-Recognition-SDK-Linux](https://github.com/FaceOnLive/Face-Recognition-SDK-Linux) |
 | Identity verification for AI agents (MCP) | [IDV-Agent](https://github.com/FaceOnLive/IDV-Agent) |
 
-## Licence and support
+## License and support
 
-Requires a valid licence key. Keep `license.txt` out of version control. Questions: contact@faceonlive.com
+Requires a valid license key. Keep `license.txt` out of version control. Questions: contact@faceonlive.com
 
 ## 📦 Full SDK download
 
